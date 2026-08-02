@@ -536,3 +536,210 @@
 2026-08-02 16:38:44 | INFO | BI | ========================
 2026-08-02 16:38:44 | INFO | BI | Executed successfully!
 2026-08-02 16:38:44 | INFO | BI | ========================
+2026-08-02 16:57:26 | INFO | BI | === RUN START ===
+2026-08-02 16:57:26 | INFO | BI | project=BI
+2026-08-02 16:57:26 | INFO | BI | repo_dir=bintel-05-reporting
+2026-08-02 16:57:26 | INFO | BI | python=3.14.6
+2026-08-02 16:57:26 | INFO | BI | os=Darwin 25.5.0
+2026-08-02 16:57:26 | INFO | BI | shell=zsh
+2026-08-02 16:57:26 | INFO | BI | cwd=.
+2026-08-02 16:57:26 | INFO | BI | github_actions=False
+2026-08-02 16:57:26 | INFO | BI | ========================
+2026-08-02 16:57:26 | INFO | BI | START Smith Spark main()
+2026-08-02 16:57:26 | INFO | BI | ========================
+2026-08-02 16:57:26 | INFO | BI | Reporting data: = data/reporting/sales_reporting_case.csv
+2026-08-02 16:57:26 | INFO | BI | CALL a function to create a Spark session........
+2026-08-02 16:57:26 | INFO | BI | Creating Spark session
+2026-08-02 16:57:29 | INFO | BI |   Spark session created
+2026-08-02 16:57:29 | INFO | BI | CALL a function to load reporting data........
+2026-08-02 16:57:29 | INFO | BI | Loading reporting data
+2026-08-02 16:57:30 | INFO | BI |   Loaded 2392 rows
+2026-08-02 16:57:30 | INFO | BI | CALL a function to slice sales by region........
+2026-08-02 16:57:30 | INFO | BI | Spark OLAP slice: Central
+2026-08-02 16:57:30 | INFO | BI | SHOW the slice result........
+2026-08-02 16:57:31 | INFO | BI | CALL a function to plot the slice result........
+2026-08-02 16:57:31 | INFO | BI | Creating chart: Sales by Category in Central
+2026-08-02 16:57:31 | INFO | BI | CALL a function to dice sales by region and category........
+2026-08-02 16:57:31 | INFO | BI | Spark OLAP dice: region and category
+2026-08-02 16:57:31 | INFO | BI | SHOW the dice result........
+2026-08-02 16:57:31 | INFO | BI | CALL a function to plot the dice result........
+2026-08-02 16:57:31 | INFO | BI | Creating chart: Central and South Home and Office Sales
+2026-08-02 16:57:31 | INFO | BI | CALL a function to roll up yearly sales........
+2026-08-02 16:57:31 | INFO | BI | Spark OLAP rollup: yearly sales
+2026-08-02 16:57:31 | INFO | BI | SHOW the rollup result........
+2026-08-02 16:57:31 | INFO | BI | CALL a function to plot yearly sales........
+2026-08-02 16:57:31 | INFO | BI | Creating chart: Yearly Sales Rollup
+2026-08-02 16:57:31 | INFO | BI | Selected year for drilldown: 2025
+2026-08-02 16:57:31 | INFO | BI | CALL a function to drill down to monthly sales........
+2026-08-02 16:57:31 | INFO | BI | Spark OLAP drilldown: monthly sales for 2025
+2026-08-02 16:57:31 | INFO | BI | SHOW the drilldown result........
+2026-08-02 16:57:31 | INFO | BI | CALL a function to plot monthly sales........
+2026-08-02 16:57:31 | INFO | BI | Creating chart: Monthly Sales Drilldown for 2025
+2026-08-02 16:57:31 | INFO | BI | CALL a function to calculate average sales by region........
+2026-08-02 16:57:31 | INFO | BI | Custom analysis: average sale amount by region
+2026-08-02 16:57:31 | INFO | BI | SHOW the average sales result........
+2026-08-02 16:57:32 | INFO | BI | CALL a function to plot average sales by region........
+2026-08-02 16:57:32 | INFO | BI | Creating chart: Average Sale Amount by Region
+2026-08-02 16:57:32 | INFO | BI | CALL a function to summarize findings........
+2026-08-02 16:57:32 | INFO | BI | ========================
+2026-08-02 16:57:32 | INFO | BI | SMITH SPARK SUMMARY
+2026-08-02 16:57:32 | INFO | BI | ========================
+2026-08-02 16:57:32 | INFO | BI | Slice: In Central, the leading category is Office ($203,152.58)
+2026-08-02 16:57:32 | INFO | BI | Dice: The strongest selected combination is Central / Office ($203,152.58)
+2026-08-02 16:57:32 | INFO | BI | Rollup: The strongest year is 2024 ($2,247,582.90)
+2026-08-02 16:57:32 | INFO | BI | Drilldown: The strongest month in 2025 is 2025-05-01 00:00:00 ($369,056.60)
+2026-08-02 16:57:32 | INFO | BI | Custom analysis: The region with the highest average sale is West ($1,606.28)
+2026-08-02 16:57:32 | INFO | BI | ========================
+2026-08-02 16:57:32 | INFO | BI | ANALYST NOTES:
+2026-08-02 16:57:32 | INFO | BI | Slice focuses on one dimension value.
+2026-08-02 16:57:32 | INFO | BI | Dice filters multiple dimensions.
+2026-08-02 16:57:32 | INFO | BI | Rollup creates a higher-level summary.
+2026-08-02 16:57:32 | INFO | BI | Drilldown reveals more detailed results.
+2026-08-02 16:57:32 | INFO | BI | Average sales compare transaction values across regions.
+2026-08-02 16:57:32 | INFO | BI | ========================
+2026-08-02 16:57:32 | INFO | BI | CALL a function to show charts........
+2026-08-02 16:57:42 | INFO | BI | Spark session stopped
+2026-08-02 16:57:42 | INFO | BI | Smith Spark workflow complete
+2026-08-02 16:57:42 | INFO | BI | CLOSE chart windows to continue.
+2026-08-02 16:57:42 | INFO | BI | Terminate this process with CTRL+c as needed.
+2026-08-02 16:57:42 | INFO | BI | ========================
+2026-08-02 16:57:42 | INFO | BI | Executed successfully!
+2026-08-02 16:57:42 | INFO | BI | ========================
+2026-08-02 16:58:29 | INFO | BI | === RUN START ===
+2026-08-02 16:58:29 | INFO | BI | project=BI
+2026-08-02 16:58:29 | INFO | BI | repo_dir=bintel-05-reporting
+2026-08-02 16:58:29 | INFO | BI | python=3.14.6
+2026-08-02 16:58:29 | INFO | BI | os=Darwin 25.5.0
+2026-08-02 16:58:29 | INFO | BI | shell=zsh
+2026-08-02 16:58:29 | INFO | BI | cwd=.
+2026-08-02 16:58:29 | INFO | BI | github_actions=False
+2026-08-02 16:58:29 | INFO | BI | ========================
+2026-08-02 16:58:29 | INFO | BI | START Smith Spark main()
+2026-08-02 16:58:29 | INFO | BI | ========================
+2026-08-02 16:58:29 | INFO | BI | Reporting data: = data/reporting/sales_reporting_case.csv
+2026-08-02 16:58:29 | INFO | BI | CALL a function to create a Spark session........
+2026-08-02 16:58:29 | INFO | BI | Creating Spark session
+2026-08-02 16:58:31 | INFO | BI |   Spark session created
+2026-08-02 16:58:31 | INFO | BI | CALL a function to load reporting data........
+2026-08-02 16:58:31 | INFO | BI | Loading reporting data
+2026-08-02 16:58:32 | INFO | BI |   Loaded 2392 rows
+2026-08-02 16:58:32 | INFO | BI | CALL a function to slice sales by region........
+2026-08-02 16:58:32 | INFO | BI | Spark OLAP slice: Central
+2026-08-02 16:58:32 | INFO | BI | SHOW the slice result........
+2026-08-02 16:58:32 | INFO | BI | CALL a function to plot the slice result........
+2026-08-02 16:58:32 | INFO | BI | Creating chart: Sales by Category in Central
+2026-08-02 16:58:32 | INFO | BI | CALL a function to dice sales by region and category........
+2026-08-02 16:58:32 | INFO | BI | Spark OLAP dice: region and category
+2026-08-02 16:58:32 | INFO | BI | SHOW the dice result........
+2026-08-02 16:58:33 | INFO | BI | CALL a function to plot the dice result........
+2026-08-02 16:58:33 | INFO | BI | Creating chart: Central and South Home and Office Sales
+2026-08-02 16:58:33 | INFO | BI | CALL a function to roll up yearly sales........
+2026-08-02 16:58:33 | INFO | BI | Spark OLAP rollup: yearly sales
+2026-08-02 16:58:33 | INFO | BI | SHOW the rollup result........
+2026-08-02 16:58:33 | INFO | BI | CALL a function to plot yearly sales........
+2026-08-02 16:58:33 | INFO | BI | Creating chart: Yearly Sales Rollup
+2026-08-02 16:58:33 | INFO | BI | Selected year for drilldown: 2025
+2026-08-02 16:58:33 | INFO | BI | CALL a function to drill down to monthly sales........
+2026-08-02 16:58:33 | INFO | BI | Spark OLAP drilldown: monthly sales for 2025
+2026-08-02 16:58:33 | INFO | BI | SHOW the drilldown result........
+2026-08-02 16:58:33 | INFO | BI | CALL a function to plot monthly sales........
+2026-08-02 16:58:33 | INFO | BI | Creating chart: Monthly Sales Drilldown for 2025
+2026-08-02 16:58:33 | INFO | BI | CALL a function to calculate average sales by region........
+2026-08-02 16:58:33 | INFO | BI | Custom analysis: average sale amount by region
+2026-08-02 16:58:33 | INFO | BI | SHOW the average sales result........
+2026-08-02 16:58:33 | INFO | BI | CALL a function to plot average sales by region........
+2026-08-02 16:58:33 | INFO | BI | Creating chart: Average Sale Amount by Region
+2026-08-02 16:58:33 | INFO | BI | CALL a function to summarize findings........
+2026-08-02 16:58:33 | INFO | BI | ========================
+2026-08-02 16:58:33 | INFO | BI | SMITH SPARK SUMMARY
+2026-08-02 16:58:33 | INFO | BI | ========================
+2026-08-02 16:58:33 | INFO | BI | Slice: In Central, the leading category is Office ($203,152.58)
+2026-08-02 16:58:33 | INFO | BI | Dice: The strongest selected combination is Central / Office ($203,152.58)
+2026-08-02 16:58:33 | INFO | BI | Rollup: The strongest year is 2024 ($2,247,582.90)
+2026-08-02 16:58:33 | INFO | BI | Drilldown: The strongest month in 2025 is 2025-05-01 00:00:00 ($369,056.60)
+2026-08-02 16:58:33 | INFO | BI | Custom analysis: The region with the highest average sale is West ($1,606.28)
+2026-08-02 16:58:33 | INFO | BI | ========================
+2026-08-02 16:58:33 | INFO | BI | ANALYST NOTES:
+2026-08-02 16:58:33 | INFO | BI | Slice focuses on one dimension value.
+2026-08-02 16:58:33 | INFO | BI | Dice filters multiple dimensions.
+2026-08-02 16:58:33 | INFO | BI | Rollup creates a higher-level summary.
+2026-08-02 16:58:33 | INFO | BI | Drilldown reveals more detailed results.
+2026-08-02 16:58:33 | INFO | BI | Average sales compare transaction values across regions.
+2026-08-02 16:58:33 | INFO | BI | ========================
+2026-08-02 16:58:33 | INFO | BI | CALL a function to show charts........
+2026-08-02 16:58:38 | INFO | BI | Spark session stopped
+2026-08-02 16:58:38 | INFO | BI | Smith Spark workflow complete
+2026-08-02 16:58:38 | INFO | BI | CLOSE chart windows to continue.
+2026-08-02 16:58:38 | INFO | BI | Terminate this process with CTRL+c as needed.
+2026-08-02 16:58:38 | INFO | BI | ========================
+2026-08-02 16:58:38 | INFO | BI | Executed successfully!
+2026-08-02 16:58:38 | INFO | BI | ========================
+2026-08-02 17:05:11 | INFO | BI | === RUN START ===
+2026-08-02 17:05:11 | INFO | BI | project=BI
+2026-08-02 17:05:11 | INFO | BI | repo_dir=bintel-05-reporting
+2026-08-02 17:05:11 | INFO | BI | python=3.14.6
+2026-08-02 17:05:11 | INFO | BI | os=Darwin 25.5.0
+2026-08-02 17:05:11 | INFO | BI | shell=zsh
+2026-08-02 17:05:11 | INFO | BI | cwd=.
+2026-08-02 17:05:11 | INFO | BI | github_actions=False
+2026-08-02 17:05:11 | INFO | BI | ========================
+2026-08-02 17:05:11 | INFO | BI | START Smith Spark main()
+2026-08-02 17:05:11 | INFO | BI | ========================
+2026-08-02 17:05:11 | INFO | BI | Reporting data: = data/reporting/sales_reporting_case.csv
+2026-08-02 17:05:11 | INFO | BI | CALL a function to create a Spark session........
+2026-08-02 17:05:11 | INFO | BI | Creating Spark session
+2026-08-02 17:05:14 | INFO | BI |   Spark session created
+2026-08-02 17:05:14 | INFO | BI | CALL a function to load reporting data........
+2026-08-02 17:05:14 | INFO | BI | Loading reporting data
+2026-08-02 17:05:15 | INFO | BI |   Loaded 2392 rows
+2026-08-02 17:05:15 | INFO | BI | CALL a function to slice sales by region........
+2026-08-02 17:05:15 | INFO | BI | Spark OLAP slice: Central
+2026-08-02 17:05:15 | INFO | BI | SHOW the slice result........
+2026-08-02 17:05:16 | INFO | BI | CALL a function to plot the slice result........
+2026-08-02 17:05:16 | INFO | BI | Creating chart: Sales by Category in Central
+2026-08-02 17:05:16 | INFO | BI | CALL a function to dice sales by region and category........
+2026-08-02 17:05:16 | INFO | BI | Spark OLAP dice: region and category
+2026-08-02 17:05:16 | INFO | BI | SHOW the dice result........
+2026-08-02 17:05:16 | INFO | BI | CALL a function to plot the dice result........
+2026-08-02 17:05:16 | INFO | BI | Creating chart: Central and South Home and Office Sales
+2026-08-02 17:05:16 | INFO | BI | CALL a function to roll up yearly sales........
+2026-08-02 17:05:16 | INFO | BI | Spark OLAP rollup: yearly sales
+2026-08-02 17:05:16 | INFO | BI | SHOW the rollup result........
+2026-08-02 17:05:16 | INFO | BI | CALL a function to plot yearly sales........
+2026-08-02 17:05:16 | INFO | BI | Creating chart: Yearly Sales Rollup
+2026-08-02 17:05:17 | INFO | BI | Selected year for drilldown: 2025
+2026-08-02 17:05:17 | INFO | BI | CALL a function to drill down to monthly sales........
+2026-08-02 17:05:17 | INFO | BI | Spark OLAP drilldown: monthly sales for 2025
+2026-08-02 17:05:17 | INFO | BI | SHOW the drilldown result........
+2026-08-02 17:05:17 | INFO | BI | CALL a function to plot monthly sales........
+2026-08-02 17:05:17 | INFO | BI | Creating chart: Monthly Sales Drilldown for 2025
+2026-08-02 17:05:17 | INFO | BI | CALL a function to calculate average sales by region........
+2026-08-02 17:05:17 | INFO | BI | Custom analysis: average sale amount by region
+2026-08-02 17:05:17 | INFO | BI | SHOW the average sales result........
+2026-08-02 17:05:17 | INFO | BI | CALL a function to plot average sales by region........
+2026-08-02 17:05:17 | INFO | BI | Creating chart: Average Sale Amount by Region
+2026-08-02 17:05:17 | INFO | BI | CALL a function to summarize findings........
+2026-08-02 17:05:17 | INFO | BI | ========================
+2026-08-02 17:05:17 | INFO | BI | SMITH SPARK SUMMARY
+2026-08-02 17:05:17 | INFO | BI | ========================
+2026-08-02 17:05:17 | INFO | BI | Slice: In Central, the leading category is Office ($203,152.58)
+2026-08-02 17:05:17 | INFO | BI | Dice: The strongest selected combination is Central / Office ($203,152.58)
+2026-08-02 17:05:17 | INFO | BI | Rollup: The strongest year is 2024 ($2,247,582.90)
+2026-08-02 17:05:17 | INFO | BI | Drilldown: The strongest month in 2025 is 2025-05-01 00:00:00 ($369,056.60)
+2026-08-02 17:05:17 | INFO | BI | Custom analysis: The region with the highest average sale is West ($1,606.28)
+2026-08-02 17:05:17 | INFO | BI | ========================
+2026-08-02 17:05:17 | INFO | BI | ANALYST NOTES:
+2026-08-02 17:05:17 | INFO | BI | Slice focuses on one dimension value.
+2026-08-02 17:05:17 | INFO | BI | Dice filters multiple dimensions.
+2026-08-02 17:05:17 | INFO | BI | Rollup creates a higher-level summary.
+2026-08-02 17:05:17 | INFO | BI | Drilldown reveals more detailed results.
+2026-08-02 17:05:17 | INFO | BI | Average sales compare transaction values across regions.
+2026-08-02 17:05:17 | INFO | BI | ========================
+2026-08-02 17:05:17 | INFO | BI | CALL a function to show charts........
+2026-08-02 17:05:21 | INFO | BI | Spark session stopped
+2026-08-02 17:05:21 | INFO | BI | Smith Spark workflow complete
+2026-08-02 17:05:21 | INFO | BI | CLOSE chart windows to continue.
+2026-08-02 17:05:21 | INFO | BI | Terminate this process with CTRL+c as needed.
+2026-08-02 17:05:21 | INFO | BI | ========================
+2026-08-02 17:05:21 | INFO | BI | Executed successfully!
+2026-08-02 17:05:21 | INFO | BI | ========================

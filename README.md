@@ -205,27 +205,59 @@ Press `Ctrl+c` (both keys together) or `Ctrl+Z` then `Enter` on Windows.
 
 ## Findings and Visuals
 
-Take screenshots of your charts and provide them here with a discussion.
-In Markdown, display a figure using:
-an exclamation mark immediately followed by square brackets containing a useful caption
-immediately followed by parentheses containing the relative path to your figure.
+For my Phase 4 project, I created a modified Spark OLAP reporting workflow in
+`olap_spark_smith.py`.
 
-In your custom project:
+### Custom Commands
 
-- your figures and narrative should reflect your work
-- this `README.md` should include your commands, process, and visuals
-- `docs/index.md` should include your narrative
+Run the reporting workflow:
 
-Replace these placeholders with screenshots from your own project run:
+```shell
+uv run python -m bizintel.olap_case
+```
 
-NOTE: These are old visuals.
-Run the example to generate the correct ones.
-Save your images to docs/images/ and update the links below.
+Run my custom Spark project:
 
-![DuckDB OLAP Reporting Results](./docs/images/Figure_1.png)
+```shell
+uv run python -m bizintel.olap_spark_smith
+```
 
-![Power BI or Spark OLAP Analysis](./docs/images/Figure_2.png)
+### What I Changed
 
+I kept the original Spark OLAP example but made a few modifications:
+
+- Changed the slice region to **Central**
+- Changed the dice regions to **Central** and **South**
+- Changed the dice categories to **Home** and **Office**
+- Added a custom analysis that calculates the **average sale amount by region**
+- Added a fifth chart showing the average sale amount by region
+- Automatically saved all charts to the `docs/images` folder
+
+### Results
+
+The project successfully generated five visualizations.
+
+#### Figure 1 - Sales by Category in Central
+
+![Sales by Category in Central](./docs/images/Figure_1.png)
+
+#### Figure 2 - Central and South Home and Office Sales
+
+![Central and South Home and Office Sales](./docs/images/Figure_2.png)
+
+#### Figure 3 - Yearly Sales Rollup
+
+![Yearly Sales Rollup](./docs/images/Figure_3.png)
+
+#### Figure 4 - Monthly Sales Drilldown
+
+![Monthly Sales Drilldown](./docs/images/Figure_4.png)
+
+#### Figure 5 - Average Sale Amount by Region
+
+![Average Sale Amount by Region](./docs/images/Figure_5.png)
+
+This modification demonstrates how Spark can perform OLAP analysis while also creating custom business metrics and automatically saving visualizations for documentation.
 ## Project Documentation
 
 Additional project instructions, terms, and notes:

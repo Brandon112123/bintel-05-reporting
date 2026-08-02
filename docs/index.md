@@ -21,19 +21,55 @@ to get the example projects running on your machine.
 
 ## Phase 4. Technical Modification
 
-Describe your small technical modification to the example project.
+For Phase 4, I created my own file named `olap_spark_smith.py` by copying the Spark OLAP example.
 
-Include:
+### What I Changed
 
-- What you changed
-- Why you chose that change
-- How you verified that it worked
-- What result, output, chart, metric, or behavior confirmed the change
+I wanted to keep the original project mostly the same while making a few meaningful changes. I:
 
-Compared with the example project,
-explain what is different and why the change matters.
+- Changed the slice region from **East** to **Central**
+- Changed the dice regions from **East** and **West** to **Central** and **South**
+- Changed the selected product categories to **Home** and **Office**
+- Added a custom analysis that calculates the **average sale amount by region**
+- Added a fifth chart showing the average sale amount for each region
+- Modified the program to automatically save all five charts to the `docs/images` folder
 
-Was it easy, or surprisingly challenging and why do you think so?
+### Why I Chose This Change
+
+I wanted to make a modification that was different from the example without changing the overall structure of the project. The average sale amount provides another way to analyze the sales data because it focuses on the average value of each transaction instead of only total sales.
+
+### How I Verified It Worked
+
+I ran the following commands:
+
+```shell
+uv run python -m bizintel.olap_case
+uv run python -m bizintel.olap_spark_smith
+```
+
+The program completed successfully, displayed all five charts, created five PNG image files inside the `docs/images` folder, and updated the `project.log` file with the custom summary.
+
+### Results
+
+The project successfully completed all OLAP operations and produced five visualizations:
+
+- Sales by Category in Central
+- Central and South Home and Office Sales
+- Yearly Sales Rollup
+- Monthly Sales Drilldown
+- Average Sale Amount by Region
+
+Compared to the original example, my project adds an additional business metric and automatically saves the charts for documentation. This modification was moderate because I had to understand how the Spark DataFrame operations, plotting functions, and reporting workflow worked together before making changes.
+
+![Sales by Category in Central](images/Figure_1.png)
+
+![Central and South Home and Office Sales](images/Figure_2.png)
+
+![Yearly Sales Rollup](images/Figure_3.png)
+
+![Monthly Sales Drilldown](images/Figure_4.png)
+
+![Average Sale Amount by Region](images/Figure_5.png)
 
 ## Phase 5. Custom Project
 
