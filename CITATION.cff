@@ -20,9 +20,12 @@ authors:
     given-names: Denise M.
     orcid: "https://orcid.org/0000-0001-6165-7389"
     affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+    - family-names: Smith
+    given-names: Brandon D.
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
 
-repository-code: "https://github.com/denisecase/bintel-05-reporting"
-url: "https://github.com/denisecase/bintel-05-reporting"
+repository-code: "https://github.com/brandon112123/bintel-05-reporting"
+url: "https://github.com/brandon112123/bintel-05-reporting"
 license: MIT
 
 abstract: >
