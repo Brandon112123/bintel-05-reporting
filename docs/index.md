@@ -71,55 +71,52 @@ Compared to the original example, my project adds an additional business metric 
 
 ![Average Sale Amount by Region](images/Figure_5.png)
 
-## Phase 5. Custom Project
+## Phase 5. Apply the Skills
 
-Describe your custom OLAP reporting work.
+For Phase 5, I applied the Spark reporting skills from the example project to create my own executive sales dashboard.
 
-### Basis and Data
+### Project Goal
 
-Describe the data warehouse you queried.
+The goal of this project was to create a simple dashboard that gives a quick overview of business performance. Instead of looking at one report at a time, the dashboard combines several important sales metrics into a single view.
 
-Include:
+### Business Question
 
-- The warehouse tables and what each contains
-- The business questions you chose to investigate
-- Why those questions matter to a business
+The dashboard answers the question:
 
-### OLAP Operations
+> Which product categories are performing the best, and what does the overall sales performance look like?
 
-Describe the slice, dice, rollup, and drilldown operations you implemented.
+### Dashboard Features
 
-Include:
+The dashboard includes:
 
-1. Slice. What dimension you chose for your **slice** and why
-2. Dice. What two dimensions you chose for your **dice** and why
-3. Drilldown. What level of **drilldown** you implemented and what it revealed
-4. Rollup. What level of **rollup** you implemented and what higher-level summary it produced
-5. OS. Your operating system
-6. Reporting Tool. Which reporting path you used: Power BI or Apache Spark
-7. Custom Reporting. What **custom operation** or **query** you added beyond the example
+- Total revenue
+- Total number of transactions
+- Average sale amount
+- Top performing product category
+- Monthly sales trend
+- Revenue share by product category
+- Category performance comparison
 
-### Findings
+### How I Completed the Project
 
-Describe what your OLAP analysis revealed.
+I created a new file named `olap_spark_apply_smith.py`.
 
-Include:
+I used Spark to read the reporting data, calculate summary statistics, group the sales by category and month, and create one executive dashboard using Matplotlib.
 
-1. Slice. What your **slice** showed about that dimension
-2. Dice. What your **dice** revealed about the combination of dimensions
-3. Drilldown. What the **drilldown** exposed that the summary view missed
-4. Rollup. What the **rollup** revealed at a higher summary level
-5. Results. Any surprising or counterintuitive results
+After the dashboard was created, it was automatically saved to the `docs/images` folder.
 
-### Summary
+To run the project, I used:
 
-Summarize your custom reporting work.
+```bash
+uv run python -m bizintel.olap_spark_apply_smith
+```
 
-Include specifics showcasing your analysis:
+### Results
 
-- What you implemented beyond the example
-- What business insights your queries produced
-- What you learned about OLAP reporting
-- What kinds of real business decisions this analysis could support
+The project successfully created an executive dashboard that summarizes the sales data in one place. The dashboard makes it easier to identify sales trends, compare product categories, and quickly understand the overall business performance.
 
-Display charts, visuals, screenshots showcasing your OLAP results.
+### What I Learned
+
+This project helped me better understand how Spark can process data and how different visualizations can be combined into a dashboard. I also learned how to organize multiple charts into one report that would be useful for business users.
+
+![Executive Dashboard](images/Phase5_Executive_Dashboard.png)

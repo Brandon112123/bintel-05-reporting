@@ -205,6 +205,8 @@ Press `Ctrl+c` (both keys together) or `Ctrl+Z` then `Enter` on Windows.
 
 ## Findings and Visuals
 
+## Phase 4
+
 For my Phase 4 project, I created a modified Spark OLAP reporting workflow in
 `olap_spark_smith.py`.
 
@@ -257,10 +259,51 @@ The project successfully generated five visualizations.
 
 ![Average Sale Amount by Region](./docs/images/Figure_5.png)
 
-This modification demonstrates how Spark can perform OLAP analysis while also creating custom business metrics and automatically saving visualizations for documentation.
-## Project Documentation
+## Findings and Visuals
 
-Additional project instructions, terms, and notes:
+## Phase 5
+
+For my Phase 5 project, I created a new file named `olap_spark_apply_smith.py`.
+
+### Custom Commands
+
+Run the reporting workflow:
+
+```shell
+uv run python -m bizintel.olap_case
+```
+
+Run my Phase 5 project:
+
+```shell
+uv run python -m bizintel.olap_spark_apply_smith
+```
+
+### What I Created
+
+For this project, I wanted to create something that looked more like a business dashboard instead of individual charts.
+
+The dashboard includes:
+
+- Total revenue
+- Total number of transactions
+- Average sale amount
+- Top performing product category
+- Monthly sales trend
+- Revenue share by product category
+- Category performance comparison
+
+Spark reads the reporting data, calculates the summary information, and creates one executive dashboard that combines the results into a single view.
+
+### Results
+
+The project successfully generated an executive dashboard and automatically saved it in the `docs/images` folder.
+
+The dashboard provides a quick overview of sales performance and makes it easier to identify trends and compare product categories without looking at several separate reports.
+
+#### Executive Dashboard
+
+![Executive Dashboard](./docs/images/Phase5_Executive_Dashboard.png)
 
 [docs/index.md](docs/index.md)
 
